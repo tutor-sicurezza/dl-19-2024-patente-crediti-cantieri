@@ -1,0 +1,77 @@
+{
+  "creditoIniziale": 30,
+  "sogliaMinima": 15,
+  "creditoMassimo": 100,
+  "premialita": [
+    {
+      "id": "p-storico-impresa",
+      "descrizione": "Storico dell impresa: assenza di provvedimenti di decurtazione nell ultimo biennio",
+      "creditiAggiuntivi": 5,
+      "frequenza": "ogni 2 anni"
+    },
+    {
+      "id": "p-investimenti-formazione",
+      "descrizione": "Investimenti volontari in formazione aggiuntiva oltre i minimi di legge (corsi RSPP, MOG 231)",
+      "creditiAggiuntivi": 5,
+      "frequenza": "una tantum, su richiesta"
+    },
+    {
+      "id": "p-adozione-mog-231",
+      "descrizione": "Adozione e attuazione di un Modello di Organizzazione e Gestione ex art. 30 D.Lgs 81/08 (compatibile D.Lgs 231/2001)",
+      "creditiAggiuntivi": 10,
+      "frequenza": "una tantum"
+    },
+    {
+      "id": "p-certificazione-bsohms-iso45001",
+      "descrizione": "Certificazione del sistema di gestione SSL secondo UNI ISO 45001:2018",
+      "creditiAggiuntivi": 10,
+      "frequenza": "una tantum, mantenimento annuale"
+    },
+    {
+      "id": "p-asseverazione-mog-paritetici",
+      "descrizione": "Asseverazione del MOG da parte di organismi paritetici ex art. 51 D.Lgs 81/08",
+      "creditiAggiuntivi": 5,
+      "frequenza": "una tantum"
+    },
+    {
+      "id": "p-attestazione-soa-i-ii",
+      "descrizione": "Possesso di attestazione SOA in classifica I o II (esonero parziale)",
+      "creditiAggiuntivi": 5,
+      "frequenza": "una tantum"
+    }
+  ],
+  "recuperoPostDecurtazione": [
+    {
+      "id": "r-corso-rspp-aggiornamento",
+      "descrizione": "Frequenza con superamento di corso di aggiornamento RSPP/ASPP secondo Accordo SR 7/07/2016 (attuale: Accordo 17/04/2025)",
+      "creditiRecuperati": 3,
+      "noteOperative": "Corso minimo 6 ore aggiornamento annuale RSPP."
+    },
+    {
+      "id": "r-corso-datore-lavoro",
+      "descrizione": "Frequenza con superamento del corso datore di lavoro RSPP (Rischio Basso/Medio/Alto secondo Accordo SR 21/12/2011)",
+      "creditiRecuperati": 5,
+      "noteOperative": "Rischio Alto: 48 ore + 14 ore aggiornamento quinquennale (Accordo SR 78/CSR 17/04/2025)."
+    },
+    {
+      "id": "r-corso-medico-competente",
+      "descrizione": "Aggiornamento ECM del medico competente (40 ECM/3 anni dei quali 70% in materia SSL)",
+      "creditiRecuperati": 2,
+      "noteOperative": "Riferimento art. 38 c. 3 D.Lgs 81/08."
+    },
+    {
+      "id": "r-attuazione-mog-post",
+      "descrizione": "Adozione e implementazione del MOG dopo la violazione",
+      "creditiRecuperati": 10,
+      "noteOperative": "Effetto equivalente all asseverazione da paritetici."
+    },
+    {
+      "id": "r-decorrenza-temporale",
+      "descrizione": "Decorrenza biennale senza ulteriori provvedimenti di decurtazione",
+      "creditiRecuperati": 3,
+      "noteOperative": "Reintegro automatico previa istanza."
+    }
+  ],
+  "limiteRecuperoMassimo": 15,
+  "noteRecupero": "Il recupero non puo comportare il superamento del punteggio iniziale (30) salvo applicazione della premialita. Il punteggio massimo complessivo non puo eccedere 100 crediti."
+}

@@ -1,0 +1,44 @@
+{
+  "fontiNormative": [
+    {
+      "atto": "DL 2 marzo 2024 n. 19",
+      "titolo": "Ulteriori disposizioni urgenti per l attuazione del PNRR",
+      "articoloRilevante": "art. 27",
+      "gazzettaUfficiale": "GU n. 52 del 02/03/2024",
+      "dataEntrataInVigore": "2024-03-02"
+    },
+    {
+      "atto": "L. 29 aprile 2024 n. 56",
+      "titolo": "Conversione in legge, con modificazioni, del DL 19/2024",
+      "gazzettaUfficiale": "GU n. 100 del 30/04/2024",
+      "dataEntrataInVigore": "2024-05-01"
+    },
+    {
+      "atto": "DM Ministero del Lavoro 18 settembre 2024 n. 132",
+      "titolo": "Regolamento attuativo della patente per chi opera in cantieri temporanei o mobili",
+      "gazzettaUfficiale": "GU n. 221 del 20/09/2024",
+      "dataEntrataInVigore": "2024-10-01"
+    }
+  ],
+  "milestone": [
+    {
+      "data": "2024-10-01",
+      "evento": "Entrata in vigore dell obbligo di patente a crediti per i cantieri",
+      "noteOperative": "Dal 1 ottobre 2024 le imprese e i lavoratori autonomi che operano nei cantieri devono possedere la patente o averne fatto richiesta tramite autocertificazione provvisoria."
+    },
+    {
+      "data": "2024-10-31",
+      "evento": "Termine per il rilascio della patente a chi ha presentato domanda nei primi 30 giorni",
+      "noteOperative": "Le autocertificazioni provvisorie restano valide fino al perfezionamento del rilascio."
+    },
+    {
+      "data": "2024-11-01",
+      "evento": "Decadenza autocertificazioni provvisorie",
+      "noteOperative": "Da questa data e necessario possedere la patente effettivamente rilasciata dall INL."
+    }
+  ],
+  "punteggioIniziale": 30,
+  "sogliaMinimaOperativita": 15,
+  "punteggioMassimoConPremialita": 100,
+  "noteSistema": "Sotto la soglia di 15 crediti scatta il divieto di operare in cantiere (eccezione: completamento lavori gia iniziati alla data del provvedimento se autorizzato dall INL)."
+}

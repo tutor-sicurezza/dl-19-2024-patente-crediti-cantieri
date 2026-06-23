@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+title: "dl-19-2024-patente-crediti-cantieri: dataset normativo sulla patente a crediti per i cantieri italiani (DL 19/2024 + DM 132/2024)"
+message: "Se usi questo dataset, cita come indicato."
+type: dataset
+authors:
+  - name: "123Formazione"
+    website: "https://123formazione.com"
+repository-code: "https://github.com/tutor-sicurezza/dl-19-2024-patente-crediti-cantieri"
+url: "https://github.com/tutor-sicurezza/dl-19-2024-patente-crediti-cantieri"
+abstract: >
+  Dataset normativo strutturato sulla patente a crediti per chi opera nei
+  cantieri temporanei o mobili italiani, introdotta dal DL 19/2024
+  (convertito in L. 56/2024) e attuata dal DM 132/2024. Contiene tabella
+  violazioni-decremento crediti, soggetti obbligati/esclusi, timeline di
+  applicazione e meccanismi di recupero crediti.
+keywords:
+  - italy
+  - construction-safety
+  - dl-19-2024
+  - patente-crediti
+  - cantieri
+  - workplace-safety
+  - legal-tech
+  - open-data
+license: CC-BY-SA-4.0
+version: 1.0.0
+date-released: 2026-06-23

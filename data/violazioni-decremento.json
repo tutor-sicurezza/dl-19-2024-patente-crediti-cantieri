@@ -1,0 +1,182 @@
+[
+  {
+    "id": "v-omessa-vdr",
+    "violazione": "Omessa redazione del documento di valutazione dei rischi (DVR)",
+    "riferimentoTUS": "art. 29 c. 1 D.Lgs 81/08",
+    "sanzioneTUS": "art. 55 c. 1 lett. a)",
+    "creditiDecurtati": 5,
+    "categoria": "grave",
+    "note": "Sanzione cumulabile con quella penale del TUS."
+  },
+  {
+    "id": "v-omessa-nomina-rspp",
+    "violazione": "Mancata designazione del Responsabile del Servizio di Prevenzione e Protezione (RSPP)",
+    "riferimentoTUS": "art. 17 c. 1 lett. b) D.Lgs 81/08",
+    "sanzioneTUS": "art. 55 c. 1 lett. b)",
+    "creditiDecurtati": 3,
+    "categoria": "grave",
+    "note": ""
+  },
+  {
+    "id": "v-omessa-formazione-lavoratori",
+    "violazione": "Mancata formazione e addestramento dei lavoratori",
+    "riferimentoTUS": "art. 37 D.Lgs 81/08",
+    "sanzioneTUS": "art. 55 c. 5 lett. c)",
+    "creditiDecurtati": 2,
+    "categoria": "grave",
+    "note": "Per ogni lavoratore non formato."
+  },
+  {
+    "id": "v-omessa-sorveglianza-sanitaria",
+    "violazione": "Mancata sorveglianza sanitaria dei lavoratori esposti",
+    "riferimentoTUS": "art. 41 D.Lgs 81/08",
+    "sanzioneTUS": "art. 55 c. 5 lett. g)",
+    "creditiDecurtati": 2,
+    "categoria": "grave",
+    "note": ""
+  },
+  {
+    "id": "v-omessi-dpi",
+    "violazione": "Mancata fornitura di DPI ai lavoratori esposti a rischi specifici",
+    "riferimentoTUS": "art. 77 D.Lgs 81/08",
+    "sanzioneTUS": "art. 87 c. 2 lett. d)",
+    "creditiDecurtati": 2,
+    "categoria": "grave",
+    "note": ""
+  },
+  {
+    "id": "v-omesso-psc",
+    "violazione": "Mancata redazione del Piano di Sicurezza e Coordinamento (PSC) da parte del CSP",
+    "riferimentoTUS": "art. 91 D.Lgs 81/08",
+    "sanzioneTUS": "art. 157 c. 1 lett. a)",
+    "creditiDecurtati": 5,
+    "categoria": "grave",
+    "note": "Cantieri soggetti all obbligo del PSC."
+  },
+  {
+    "id": "v-omesso-pos",
+    "violazione": "Mancata redazione del Piano Operativo di Sicurezza (POS)",
+    "riferimentoTUS": "art. 96 c. 1 lett. g) D.Lgs 81/08",
+    "sanzioneTUS": "art. 159 c. 2 lett. a)",
+    "creditiDecurtati": 5,
+    "categoria": "grave",
+    "note": ""
+  },
+  {
+    "id": "v-mancata-verifica-pos",
+    "violazione": "Mancata verifica idoneita tecnico professionale delle imprese esecutrici/lavoratori autonomi",
+    "riferimentoTUS": "art. 90 c. 9 D.Lgs 81/08 + Allegato XVII",
+    "sanzioneTUS": "art. 157 c. 1 lett. c)",
+    "creditiDecurtati": 3,
+    "categoria": "media",
+    "note": "Obbligo del committente o responsabile dei lavori."
+  },
+  {
+    "id": "v-cadute-alto",
+    "violazione": "Mancata adozione delle misure di protezione contro cadute dall alto (parapetti, imbragature, linee vita)",
+    "riferimentoTUS": "artt. 111-115 D.Lgs 81/08",
+    "sanzioneTUS": "art. 159 c. 2 lett. c)",
+    "creditiDecurtati": 10,
+    "categoria": "gravissima",
+    "note": "Una delle principali cause di infortunio mortale in cantiere."
+  },
+  {
+    "id": "v-ponteggi-non-autorizzati",
+    "violazione": "Montaggio/uso ponteggi senza Pi.M.U.S. o senza personale formato",
+    "riferimentoTUS": "artt. 134, 136 D.Lgs 81/08",
+    "sanzioneTUS": "art. 159 c. 2 lett. c) - art. 87",
+    "creditiDecurtati": 5,
+    "categoria": "grave",
+    "note": "Piano di Montaggio, Uso e Smontaggio obbligatorio."
+  },
+  {
+    "id": "v-scavi-non-armati",
+    "violazione": "Esecuzione di scavi senza armature/sbatacchiature o senza valutazione del rischio seppellimento",
+    "riferimentoTUS": "art. 119 D.Lgs 81/08",
+    "sanzioneTUS": "art. 159 c. 2 lett. c)",
+    "creditiDecurtati": 8,
+    "categoria": "gravissima",
+    "note": "Scavi profondi oltre 1,5 m."
+  },
+  {
+    "id": "v-elettrico-cantiere",
+    "violazione": "Impianti elettrici di cantiere non conformi a CEI 64-17 / mancata dichiarazione di conformita",
+    "riferimentoTUS": "artt. 80-86 D.Lgs 81/08 + DM 37/2008",
+    "sanzioneTUS": "art. 87",
+    "creditiDecurtati": 3,
+    "categoria": "media",
+    "note": ""
+  },
+  {
+    "id": "v-amianto-cantiere",
+    "violazione": "Lavori di bonifica/rimozione amianto senza piano di lavoro notificato alla ASL",
+    "riferimentoTUS": "artt. 249-250, 256 D.Lgs 81/08",
+    "sanzioneTUS": "art. 262 c. 2",
+    "creditiDecurtati": 10,
+    "categoria": "gravissima",
+    "note": "Iscrizione albo gestori ambientali categoria 10."
+  },
+  {
+    "id": "v-attrezzature-non-abilitate",
+    "violazione": "Uso di attrezzature soggette ad abilitazione (gru, escavatori, PLE, ecc.) da parte di operatori non formati",
+    "riferimentoTUS": "art. 73 c. 5 D.Lgs 81/08 + Accordo SR 22/02/2012",
+    "sanzioneTUS": "art. 87 c. 2 lett. c)",
+    "creditiDecurtati": 5,
+    "categoria": "grave",
+    "note": ""
+  },
+  {
+    "id": "v-mancata-recinzione",
+    "violazione": "Mancata recinzione del cantiere o assenza di segnaletica di pericolo",
+    "riferimentoTUS": "art. 109 D.Lgs 81/08 + Allegato XVIII",
+    "sanzioneTUS": "art. 159",
+    "creditiDecurtati": 1,
+    "categoria": "lieve",
+    "note": ""
+  },
+  {
+    "id": "v-lavori-irregolari-fino-20pct",
+    "violazione": "Impiego di lavoratori in nero in misura fino al 20% del totale presenti in cantiere",
+    "riferimentoTUS": "art. 14 D.Lgs 81/08 (sospensione attivita)",
+    "sanzioneTUS": "art. 14",
+    "creditiDecurtati": 5,
+    "categoria": "grave",
+    "note": "Provvedimento di sospensione INL/ASL ai sensi art. 14."
+  },
+  {
+    "id": "v-lavori-irregolari-oltre-20pct",
+    "violazione": "Impiego di lavoratori in nero oltre il 20% del totale (sospensione attivita ex art. 14)",
+    "riferimentoTUS": "art. 14 D.Lgs 81/08",
+    "sanzioneTUS": "art. 14",
+    "creditiDecurtati": 15,
+    "categoria": "gravissima",
+    "note": "Soglia che fa scattare automaticamente la sospensione."
+  },
+  {
+    "id": "v-omessa-comunicazione-infortunio",
+    "violazione": "Mancata comunicazione INAIL infortuni con prognosi >=1 giorno (art. 18 c. 1 lett. r)",
+    "riferimentoTUS": "art. 18 c. 1 lett. r) D.Lgs 81/08",
+    "sanzioneTUS": "art. 55 c. 5 lett. h)",
+    "creditiDecurtati": 1,
+    "categoria": "lieve",
+    "note": "Termine 48 ore via portale INAIL CIO."
+  },
+  {
+    "id": "v-infortunio-mortale-violazione",
+    "violazione": "Infortunio mortale con accertata responsabilita penale del datore/dirigente/preposto",
+    "riferimentoTUS": "art. 589 c. 2 c.p. + artt. TUS rilevanti",
+    "sanzioneTUS": "art. 300 D.Lgs 81/08",
+    "creditiDecurtati": 20,
+    "categoria": "gravissima",
+    "note": "Decremento massimo possibile (art. 27 c. 7 DL 19/2024). Comporta sospensione patente fino a 18 mesi se crediti residui sotto soglia."
+  },
+  {
+    "id": "v-infortunio-grave-violazione",
+    "violazione": "Infortunio con inabilita permanente >40% o grave con accertata responsabilita penale",
+    "riferimentoTUS": "art. 590 c. 3 c.p.",
+    "sanzioneTUS": "art. 300 D.Lgs 81/08",
+    "creditiDecurtati": 15,
+    "categoria": "gravissima",
+    "note": ""
+  }
+]

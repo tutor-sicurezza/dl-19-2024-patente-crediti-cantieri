@@ -1,0 +1,44 @@
+{
+  "ambitoApplicazione": {
+    "fonte": "art. 27 c. 1 DL 19/2024 (conv. L. 56/2024)",
+    "descrizione": "Patente a crediti obbligatoria per imprese e lavoratori autonomi che operano fisicamente nei cantieri temporanei o mobili individuati dall art. 89 c. 1 lett. a) D.Lgs 81/08 (Titolo IV)."
+  },
+  "soggettiIncluse": [
+    {
+      "categoria": "imprese edili",
+      "descrizione": "Tutte le imprese che eseguono lavori edili o di ingegneria civile elencati nell Allegato X del D.Lgs 81/08"
+    },
+    {
+      "categoria": "imprese affidatarie e subappaltatrici",
+      "descrizione": "Comprese le imprese che svolgono anche solo posa, finiture, impiantistica nel cantiere"
+    },
+    {
+      "categoria": "lavoratori autonomi",
+      "descrizione": "Lavoratori autonomi che operano in cantiere ex art. 89 c. 1 lett. a)"
+    },
+    {
+      "categoria": "imprese stabilite in altro Stato UE",
+      "descrizione": "Soggette a obbligo equivalente: documento riconosciuto dallo Stato di stabilimento o adempimento via SUAP"
+    }
+  ],
+  "soggettiEsclusi": [
+    {
+      "categoria": "imprese con attestazione SOA classifica III o superiore",
+      "riferimento": "art. 27 c. 2 DL 19/2024",
+      "descrizione": "Esonero totale dalla patente a crediti grazie alla certificazione SOA per importi pari o superiori a euro 516.457."
+    },
+    {
+      "categoria": "prestatori di mera fornitura di materiali",
+      "descrizione": "Forniture senza posa in opera nel cantiere"
+    },
+    {
+      "categoria": "professionisti intellettuali",
+      "descrizione": "Progettisti, direttori lavori, coordinatori per la sicurezza in quanto tali (per la loro attivita di studio/progettazione)"
+    }
+  ],
+  "soggettoRilasciante": {
+    "ente": "Ispettorato Nazionale del Lavoro (INL)",
+    "modalita": "Domanda telematica via portale INL con dichiarazione sostitutiva ex DPR 445/2000",
+    "tempistica": "Rilascio in tempo reale o entro 30 giorni dall accertamento dei requisiti"
+  }
+}
